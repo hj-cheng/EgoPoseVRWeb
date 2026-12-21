@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <link rel="stylesheet" href="./static/css/index.css">
-  <link rel="icon" href="./static/images/logo-small-nobg.png">
+  <link rel="icon" href="./static/images/favicon.svg">
 
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
   <script defer src="./static/js/fontawesome.all.min.js"></script>
@@ -95,6 +95,44 @@
       font-size: 0.95rem;
     }
 
+    .fig-caption {
+      margin-top: 0.75rem;
+      line-height: 1.5;
+      font-size: 0.9rem;
+      color: #7a7a7a;
+      text-align: justify;
+    }
+
+    .paper-fig {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .video-placeholder {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 10px;
+      background: #f5f5f5;
+      border: 1px dashed #b5b5b5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #7a7a7a;
+      font-size: 1.1rem;
+    }
+
+    .results-table th,
+    .results-table td {
+      text-align: center !important;
+      vertical-align: middle !important;
+    }
+
+    .results-table tr.ours td {
+      font-weight: 600;
+      background: #f3f0ff;
+    }
+
     .contribution-block {
       margin-top: 0.5rem;
       font-style: italic;
@@ -124,14 +162,13 @@
               EgoPoseVR: Spatiotemporal Multi-Modal Reasoning for Egocentric Full-Body Pose in Virtual Reality
             </h1>
 
-
             <div class="author-block-container is-size-5">
               <div class="publication-authors">
                 <span class="author-block">
-                  <a href="https://hj-cheng.github.io/">Haojie Cheng</a><sup>1</sup>,</span>
+                  <a href="https://hj-cheng.github.io/">Haojie Cheng</a><sup>1</sup>
+                </span>
                 <span class="author-block">
-                <span class="author-block">
-                  <a href="https://hj-cheng.github.io/EgoPoseVRWeb/">Shaun Jing Heng Ong</a><sup>1</sup>
+                  Shaun Jing Heng Ong<sup>1</sup>
                 </span>
                 <span class="author-block">
                   <a href="https://shaoyuca.github.io/mypage/">Shaoyu Cai</a><sup>1</sup>
@@ -139,10 +176,10 @@
               </div>
               <div class="publication-authors">
                 <span class="author-block">
-                  <a href="https://hj-cheng.github.io/EgoPoseVRWeb/">Aiden Tat Yang Koh</a><sup>1</sup>
+                  Aiden Tat Yang Koh<sup>1</sup>
                 </span>
                 <span class="author-block">
-                  <a href="https://hj-cheng.github.io/EgoPoseVRWeb/">Fuxi Ouyang</a><sup>2</sup>
+                  Fuxi Ouyang<sup>2</sup>
                 </span>
                 <span class="author-block">
                   <a href="https://cde.nus.edu.sg/edic/staff/khoo-eng-tat/">Eng Tat Khoo</a><sup>1</sup>
@@ -150,12 +187,13 @@
               </div>
 
               <div class="affiliation-block">
-                <span class="author-block"><sup>1</sup>National University of Singapore
-                 </span><br>
+                <span class="author-block"><sup>1</sup>National University of Singapore</span><br>
                 <span class="author-block"><sup>2</sup>Singapore University of Technology and Design</span>
               </div>
+              <div class="affiliation-block">
+                <span class="author-block"><strong>IEEE Transactions on Visualization and Computer Graphics (IEEE VR 2026)</strong></span>
+              </div>
             </div>
-            
 
             <div class="publication-links">
               <!-- Paper -->
@@ -165,6 +203,15 @@
                     <i class="fas fa-file-pdf"></i>
                   </span>
                   <span>Paper</span>
+                </a>
+              </span>
+              <!-- IEEE Xplore -->
+              <span class="link-block">
+                <a href="https://doi.org/10.1109/TVCG.2026.3680618" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="fas fa-book"></i>
+                  </span>
+                  <span>IEEE Xplore</span>
                 </a>
               </span>
               <!-- arXiv -->
@@ -201,7 +248,7 @@
     </div>
   </section>
 
-  <!-- Big Demo Section -->
+  <!-- Video Section -->
   <section class="section">
     <div class="container is-max-desktop">
       <h2 class="title is-3 has-text-centered">Video</h2>
@@ -222,7 +269,6 @@
     </div>
   </section>
 
-
   <!-- Abstract Section -->
   <section class="section">
     <div class="container is-max-desktop">
@@ -231,17 +277,18 @@
         <div class="column is-four-fifths">
           <div class="content has-text-justified">
             <p>
-            Immersive virtual reality (VR) applications demand accurate, temporally coherent full-body pose tracking. Recent head-mounted camera-based approaches show promise in egocentric pose estimation, but encounter challenges when applied to VR head-mounted displays (HMDs), including temporal instability, inaccurate lower-body estimation, and the lack of real-time performance. To address these limitations, we present EgoPoseVR, an end-to-end framework for accurate egocentric full-body pose estimation in VR that integrates headset motion cues with egocentric RGB-D observations through a dual-modality fusion pipeline. A spatiotemporal encoder extracts frame- and joint-level representations, which are fused via cross-attention to fully exploit complementary motion cues across modalities. A kinematic optimization module then imposes constraints from HMD signals, enhancing the accuracy and stability of pose estimation. To facilitate training and evaluation, we introduce a large-scale synthetic dataset of over 1.8 million temporally aligned HMD and RGB-D frames across diverse VR scenarios. Experimental results show that EgoPoseVR outperforms state-of-the-art egocentric pose estimation models. A user study in real-world scenes further shows that EgoPoseVR achieved significantly higher subjective ratings in accuracy, stability, embodiment, and intention for future use compared to baseline methods. These results show that EgoPoseVR enables robust full-body pose tracking, offering a practical solution for accurate VR embodiment without requiring additional body-worn sensors or room-scale tracking systems.
+            Immersive virtual reality (VR) applications demand accurate, temporally coherent full-body pose tracking. Recent head-mounted camera-based approaches show promise in egocentric pose estimation, but encounter challenges when applied to VR head-mounted displays (HMDs), including temporal instability, inaccurate lower-body estimation, and the lack of real-time inference. To address these limitations, we present EgoPoseVR, an end-to-end framework for accurate egocentric full-body pose estimation in VR that integrates headset motion cues with egocentric RGB-D observations through a dual-modality fusion pipeline. A spatiotemporal encoder extracts frame- and joint-level representations, which are fused via cross-attention to fully exploit complementary motion cues across modalities. A kinematic optimization module then imposes constraints from HMD signals, enhancing the accuracy and stability of pose estimation. To facilitate training and evaluation, we introduce a large-scale synthetic dataset of over 1.8 million temporally aligned HMD and RGB-D frames across diverse VR scenarios. Experimental results show that EgoPoseVR outperforms state-of-the-art egocentric pose estimation models. A user study in real-world scenes further shows that EgoPoseVR achieved significantly higher subjective ratings in accuracy, stability, embodiment, and intention for future use compared to baseline methods. These results show that EgoPoseVR enables robust full-body pose tracking, offering a practical solution for accurate VR embodiment without requiring additional body-worn sensors or room-scale tracking systems.
             </p>
           </div>
         </div>
       </div>
 
-      <!-- Teaser Image -->
       <div class="columns is-centered has-text-centered" style="margin-top: 2rem;">
         <div class="column is-full-width">
-          <img src="./static/images/Teaser.png" alt="Teaser Image"
-            style="width: 100%; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+          <img src="./static/images/Teaser.png" alt="Teaser Image" class="paper-fig">
+          <p class="fig-caption">
+            Egocentric full-body pose estimation in VR enabled by an integrated setup that combines a VR headset with hand controllers and a headset-mounted downward-facing RGB-D camera. The configuration supports real-time and accurate tracking of both upper- and lower-body movements to facilitate natural avatar control and immersive interaction.
+          </p>
         </div>
       </div>
     </div>
@@ -251,16 +298,59 @@
   <section class="section">
     <div class="container is-max-desktop">
       <h2 class="title is-3 has-text-centered">Method</h2>
-      <div class="columns is-centered has-text-centered">
+      <div class="columns is-centered has-text-centered" style="margin-top: 1rem;">
         <div class="column is-full-width">
-          <img src="./static/images/Pipeline.jpg" alt="Method Image"
-            style="width: 100%; border-radius: 10px; margin-top: 1rem; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+          <img src="./static/images/Pipeline.jpg" alt="EgoPoseVR framework" class="paper-fig">
+          <p class="fig-caption">
+            Workflow of the EgoPoseVR framework for egocentric full-body pose estimation in VR. HMD motion and egocentric downward-facing RGB-D inputs are jointly encoded by the spatiotemporal module to predict full-body poses. A tailored kinematic optimization via energy functions ensures structurally consistent and immersive avatar rendering.
+          </p>
+        </div>
+      </div>
+      <div class="columns is-variable is-5" style="margin-top: 1.5rem;">
+        <div class="column">
+          <h4 class="title is-5">Dual-Stream Spatiotemporal Encoding</h4>
+          <div class="content">
+            <p>
+              The motion stream operates on headset and controller trajectories, while the visual stream encodes temporally stable joints extracted from the RGB-D input with a visibility-aware joint detection module. Each stream uses Transformer layers that capture frame-wise temporal dynamics and joint-wise dependencies.
+            </p>
+          </div>
+        </div>
+        <div class="column">
+          <h4 class="title is-5">Cross-Modal Fusion</h4>
+          <div class="content">
+            <p>
+              HMD features act as queries and RGB-D features provide keys and values in a multi-head cross-attention module, so that motion features selectively attend to relevant visual cues. Two decoding branches then predict the pelvis rotation and the local rotations of the remaining joints.
+            </p>
+          </div>
+        </div>
+        <div class="column">
+          <h4 class="title is-5">Kinematic Pose Optimization</h4>
+          <div class="content">
+            <p>
+              An energy-based optimization refines the predicted joint positions. An alignment term keeps the head and hands consistent with the tracked HMD signals, and a structure-preservation term penalizes deviations in bone length and bone direction.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="columns is-variable is-5 is-vcentered" style="margin-top: 1.5rem;">
+        <div class="column is-half">
+          <img src="./static/images/KPO.png" alt="Kinematic pose optimization" class="paper-fig">
+          <p class="fig-caption">
+            Pose refinement under different kinematic pose optimization settings. From left to right: original pose, alignment term only, and alignment plus structure-preservation terms. The semi-transparent mesh is the ground-truth pose, while the predicted mesh is color-coded by the pose error (redder indicates higher error).
+          </p>
+        </div>
+        <div class="column is-half">
+          <img src="./static/images/SystemArchitecture.png" alt="System architecture" class="paper-fig">
+          <p class="fig-caption">
+            System architecture illustrating cross-device data transmission for real-time SMPL pose estimation and visualization. RGB-D images and HMD pose data are streamed to an inference server over a persistent WebSocket connection, and the refined pose is returned for in-headset and third-person rendering.
+          </p>
         </div>
       </div>
     </div>
   </section>
 
-    <section class="section">
+  <!-- Dataset Section -->
+  <section class="section">
     <div class="container is-max-desktop">
       <h2 class="title is-3 has-text-centered">EgoPoseVR Dataset</h2>
 
@@ -272,7 +362,7 @@
           <div class="content">
             <ul>
               <li><strong>Motions:</strong> 2,350 (from AMASS)</li>
-              <li><strong>Scenes:</strong> 8 UE5 environments × 30 locations + 100 HDR images</li>
+              <li><strong>Scenes:</strong> 8 UE5 environments &times; 30 locations + 100 HDR images</li>
               <li><strong>Outfits:</strong> 100 garments + 20 shoes</li>
               <li><strong>Generated Sequences:</strong> 18,235</li>
               <li><strong>Generated Frames:</strong> 1.8M (60 FPS)</li>
@@ -286,11 +376,12 @@
           <div class="content">
             <ul>
               <li>Temporal RGB-D egocentric downward-facing images</li>
-              <li>3D pose of VR headset & controllers</li>
-              <li>SMPL pelvis & camera-centered joint poses (3D)</li>
+              <li>3D pose of VR headset &amp; controllers</li>
+              <li>SMPL pelvis &amp; camera-centered joint poses (3D)</li>
               <li>2D joint projections in RGB images</li>
+              <li>Per-joint visibility labels</li>
               <li>SMPL structural parameters</li>
-              <li>Camera intrinsics & head extrinsics</li>
+              <li>Camera intrinsics &amp; head extrinsics</li>
             </ul>
           </div>
         </div>
@@ -300,31 +391,83 @@
       <!-- VIDEO -->
       <div class="columns is-centered has-text-centered">
         <div class="column is-four-fifths">
-          <video 
-            controls 
+          <video
+            controls
             preload="metadata"
             style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);">
-            
+
             <source src="./static/videos/Dataset.mp4" type="video/mp4">
           </video>
         </div>
       </div>
 
+      <div class="columns is-centered has-text-centered" style="margin-top: 1.5rem;">
+        <div class="column is-full-width">
+          <img src="./static/images/DatasetExamples.png" alt="Dataset examples" class="paper-fig">
+          <p class="fig-caption">
+            Example images from the dataset showing third-person and egocentric RGB-D views. Green dots indicate 2D joint projections and pink dashed boxes mark the motion blur regions.
+          </p>
+        </div>
+      </div>
     </div>
   </section>
 
+  <!-- Quantitative Results Section -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Quantitative Results</h2>
+      <div class="table-container" style="margin-top: 1rem;">
+        <table class="table is-bordered is-narrow is-fullwidth results-table">
+          <thead>
+            <tr><th></th><th>Method</th><th>MPJPE-U &darr;</th><th>MPJPE-L &darr;</th><th>PA-MPJPE-U &darr;</th><th>PA-MPJPE-L &darr;</th><th>MPJRE-U &darr;</th><th>MPJRE-L &darr;</th><th>FPS &uarr;</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>A</td><td>EgoPoser</td><td>5.61 &plusmn; 3.76</td><td>8.45 &plusmn; 5.99</td><td>4.13 &plusmn; 2.56</td><td>7.36 &plusmn; 5.08</td><td>15.48 &plusmn; 6.24</td><td>10.72 &plusmn; 4.89</td><td>216 &plusmn; 16</td></tr>
+            <tr><td>B</td><td>EgoPoser + EgoPoseFormer</td><td>4.92 &plusmn; 3.35</td><td>6.44 &plusmn; 4.92</td><td>3.66 &plusmn; 2.41</td><td>5.34 &plusmn; 3.94</td><td>15.39 &plusmn; 6.21</td><td>9.97 &plusmn; 4.63</td><td>29 &plusmn; 1</td></tr>
+            <tr><td>C</td><td>Proposed HMD + EgoPoseFormer</td><td>3.60 &plusmn; 2.80</td><td>5.82 &plusmn; 4.88</td><td>2.68 &plusmn; 1.81</td><td>4.83 &plusmn; 3.80</td><td>8.59 &plusmn; 4.06</td><td>7.73 &plusmn; 4.24</td><td>29 &plusmn; 2</td></tr>
+            <tr><td>D</td><td>Proposed HMD + Proposed RGB (M)</td><td>3.57 &plusmn; 2.71</td><td>5.23 &plusmn; 4.86</td><td>2.55 &plusmn; 1.80</td><td>4.20 &plusmn; 3.73</td><td>8.33 &plusmn; 4.04</td><td>7.29 &plusmn; 4.28</td><td>155 &plusmn; 6</td></tr>
+            <tr class="ours"><td>E</td><td>EgoPoseVR (HMD + RGB-D (M) + KPO)</td><td>1.66 &plusmn; 1.05</td><td>4.75 &plusmn; 4.35</td><td>2.05 &plusmn; 1.53</td><td>3.63 &plusmn; 3.31</td><td>8.21 &plusmn; 3.96</td><td>6.74 &plusmn; 3.94</td><td>97 &plusmn; 6</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fig-caption">
+        Module-level comparison with state-of-the-art methods on the synthetic dataset. Metrics are reported separately for the upper body (-U) and lower body (-L). MPJPE and PA-MPJPE are in cm, MPJRE is in degrees.
+      </p>
+      <h4 class="title is-5" style="margin-top: 2rem;">Ablation Study</h4>
+      <div class="table-container" style="margin-top: 1rem;">
+        <table class="table is-bordered is-narrow is-fullwidth results-table">
+          <thead>
+            <tr><th>Method</th><th>MPJPE &darr;</th><th>PA-MPJPE &darr;</th><th>MPJRE &darr;</th><th>FPS &uarr;</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>HMD Only</td><td>6.26 &plusmn; 4.03</td><td>4.85 &plusmn; 3.05</td><td>9.26 &plusmn; 3.85</td><td>212 &plusmn; 6</td></tr>
+            <tr><td>HMD + RGB (S)</td><td>4.42 &plusmn; 3.47</td><td>3.37 &plusmn; 2.57</td><td>8.12 &plusmn; 3.82</td><td>158 &plusmn; 8</td></tr>
+            <tr><td>HMD + RGB (M)</td><td>4.25 &plusmn; 3.28</td><td>3.22 &plusmn; 2.47</td><td>7.90 &plusmn; 3.68</td><td>155 &plusmn; 6</td></tr>
+            <tr><td>HMD + RGB-D (M)</td><td>3.95 &plusmn; 3.05</td><td>2.96 &plusmn; 2.21</td><td>7.61 &plusmn; 3.51</td><td>154 &plusmn; 7</td></tr>
+            <tr class="ours"><td>+ KPO (Full System)</td><td>2.92 &plusmn; 2.16</td><td>2.70 &plusmn; 2.17</td><td>7.61 &plusmn; 3.51</td><td>97 &plusmn; 6</td></tr>
+            <tr><td>&minus; Cross-Modal Fusion</td><td>4.08 &plusmn; 3.03</td><td>3.10 &plusmn; 2.19</td><td>7.65 &plusmn; 3.62</td><td>156 &plusmn; 5</td></tr>
+            <tr><td>&minus; Spatiotemporal Encoder</td><td>6.42 &plusmn; 4.19</td><td>5.35 &plusmn; 3.28</td><td>14.29 &plusmn; 5.07</td><td>189 &plusmn; 6</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fig-caption">
+        Ablation study of input modalities and model components. (S): single-frame RGB input; (M): multi-frame RGB input.
+      </p>
+    </div>
+  </section>
 
-    <section class="section">
+  <!-- Qualitative Results Section -->
+  <section class="section">
     <div class="container is-max-desktop">
       <h2 class="title is-3 has-text-centered">Qualitative Results</h2>
 
-      <!-- Table 7 (A–J) summary above the figure -->
+      <!-- Table 7 (A-J) summary above the figure -->
       <div class="box" style="margin-top: 1rem; margin-bottom: 1.25rem;">
         <div class="columns is-variable is-6">
-          <!-- Left column: A–E (competitors + hybrids) -->
+          <!-- Left column: A-E (competitors + hybrids) -->
           <div class="column">
             <p class="is-size-6 has-text-weight-semibold" style="margin-bottom: 0.5rem;">
-              Competitor methods (A–E)
+              Competitor methods (A&ndash;E)
             </p>
             <div class="content" style="margin-top: 0;">
               <ul style="margin-top: 0;">
@@ -337,10 +480,10 @@
             </div>
           </div>
 
-          <!-- Right column: F–J (ablations) -->
+          <!-- Right column: F-J (ablations) -->
           <div class="column">
             <p class="is-size-6 has-text-weight-semibold" style="margin-bottom: 0.5rem;">
-              Ablation settings (F–J)
+              Ablation settings (F&ndash;J)
             </p>
             <div class="content" style="margin-top: 0;">
               <ul style="margin-top: 0;">
@@ -355,25 +498,52 @@
         </div>
       </div>
 
-      <!-- Figure -->
-      <div class="columns is-centered has-text-centered">
+      <div class="columns is-centered has-text-centered" style="margin-top: 0;">
         <div class="column is-full-width">
-          <img src="./static/images/QualitativeResults.jpg" alt="Qualitative Results"
-            style="width: 100%; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+          <img src="./static/images/QualitativeResults.jpg" alt="Qualitative Results" class="paper-fig">
+          <p class="fig-caption">
+            Qualitative results comparing competitor methods (left column, A&ndash;E) with the ablation study (right column, F&ndash;J). Each row illustrates the same motion for direct comparison. In each subfigure, the leftmost blue avatar denotes the ground truth, while the remaining five avatars from left to right correspond to configurations A&ndash;E (for the competitor comparison) and F&ndash;J (for the ablation study). Pose errors are visualized relative to the ground truth, with deeper red indicating larger deviations.
+          </p>
         </div>
       </div>
-
-      <!-- Caption below the figure -->
-      <p class="is-size-10 has-text-grey" style="margin-top: 0.75rem; line-height: 1.5;">
-        Qualitative results comparing competitor methods (left column, A–E)
-        with the ablation study (right column, F–J). Each row illustrates the same motion for direct comparison.
-        In each subfigure, the leftmost blue avatar denotes the ground truth, while the remaining five avatars
-        from left to right correspond to configurations A–E (for the competitor comparison) and F–J (for the ablation study).
-        Pose errors are visualized relative to the ground truth, with deeper red indicating larger deviations.
-      </p>
     </div>
   </section>
 
+  <!-- Real-World Section -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Real-World Evaluation and User Study</h2>
+      <div class="columns is-centered has-text-centered" style="margin-top: 0;">
+        <div class="column is-full-width">
+          <img src="./static/images/RealWorld.png" alt="Real-world comparison" class="paper-fig">
+          <p class="fig-caption">
+            Comparison with existing methods in real-world scenes (high-knee, squat, and sitting motions). From left to right, the avatars are generated by EgoPoser, EgoPoser + EgoPoseFormer, and the proposed EgoPoseVR. The foreground users illustrate the real-world motions, while the background avatars demonstrate their synchronized virtual counterparts in real time.
+          </p>
+        </div>
+      </div>
+      <div class="columns is-vcentered is-variable is-6" style="margin-top: 1.5rem;">
+        <div class="column is-half">
+          <img src="./static/images/UserStudy.png" alt="User study results" style="width: 100%;">
+          <p class="fig-caption">
+            Ratings on a 5-point Likert scale. (n.s.): no statistical significance, (*): p &le; 0.05, (**): p &le; 0.01, (***): p &le; 0.001.
+          </p>
+        </div>
+        <div class="column is-half">
+          <div class="content">
+            <p>20 participants freely performed whole-body movements while avatars driven by the three methods were rendered side by side. Friedman tests revealed significant differences for all questionnaire items (<em>p</em> &lt; 0.001), and EgoPoseVR was rated significantly higher than both baselines (<em>p</em> &lt; 0.01).</p>
+            <ul>
+              <li><strong>Q1:</strong> The avatar's upper body movements accurately reflected my real-world movements.</li>
+              <li><strong>Q2:</strong> The avatar's lower body movements accurately reflected my real-world movements.</li>
+              <li><strong>Q3:</strong> The avatar's movements were synchronized (real-time) with my actions.</li>
+              <li><strong>Q4:</strong> The avatar's motion appeared stable and free of noticeable jittering.</li>
+              <li><strong>Q5:</strong> I felt that the avatar's body was a natural extension of my own body.</li>
+              <li><strong>Q6:</strong> I would prefer to use this pose estimation method and its associated device in future VR applications.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- Citation Section -->
   <section class="section" id="BibTeX">
@@ -382,8 +552,13 @@
       <pre><code>@article{cheng2026egoposevr,
   title={EgoPoseVR: Spatiotemporal Multi-Modal Reasoning for Egocentric Full-Body Pose in Virtual Reality},
   author={Cheng, Haojie and Ong, Shaun Jing Heng and Cai, Shaoyu and Koh, Aiden Tat Yang and Ouyang, Fuxi and Khoo, Eng Tat},
-  journal={arXiv preprint arXiv:2602.05590},
-  year={2026}}
+  journal={IEEE Transactions on Visualization and Computer Graphics},
+  volume={32},
+  number={5},
+  pages={3211--3221},
+  year={2026},
+  publisher={IEEE},
+  doi={10.1109/TVCG.2026.3680618}}
 </code></pre>
     </div>
   </section>
