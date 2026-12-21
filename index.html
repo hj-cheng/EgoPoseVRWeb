@@ -412,50 +412,6 @@
     </div> -->
   </section>
 
-  <!-- Quantitative Results Section -->
-  <section class="section">
-    <div class="container is-max-desktop">
-      <h2 class="title is-3 has-text-centered">Quantitative Results</h2>
-      <div class="table-container" style="margin-top: 1rem;">
-        <table class="table is-bordered is-narrow is-fullwidth results-table">
-          <thead>
-            <tr><th></th><th>Method</th><th>MPJPE-U &darr;</th><th>MPJPE-L &darr;</th><th>PA-MPJPE-U &darr;</th><th>PA-MPJPE-L &darr;</th><th>MPJRE-U &darr;</th><th>MPJRE-L &darr;</th><th>FPS &uarr;</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>A</td><td>EgoPoser</td><td>5.61 &plusmn; 3.76</td><td>8.45 &plusmn; 5.99</td><td>4.13 &plusmn; 2.56</td><td>7.36 &plusmn; 5.08</td><td>15.48 &plusmn; 6.24</td><td>10.72 &plusmn; 4.89</td><td>216 &plusmn; 16</td></tr>
-            <tr><td>B</td><td>EgoPoser + EgoPoseFormer</td><td>4.92 &plusmn; 3.35</td><td>6.44 &plusmn; 4.92</td><td>3.66 &plusmn; 2.41</td><td>5.34 &plusmn; 3.94</td><td>15.39 &plusmn; 6.21</td><td>9.97 &plusmn; 4.63</td><td>29 &plusmn; 1</td></tr>
-            <tr><td>C</td><td>Proposed HMD + EgoPoseFormer</td><td>3.60 &plusmn; 2.80</td><td>5.82 &plusmn; 4.88</td><td>2.68 &plusmn; 1.81</td><td>4.83 &plusmn; 3.80</td><td>8.59 &plusmn; 4.06</td><td>7.73 &plusmn; 4.24</td><td>29 &plusmn; 2</td></tr>
-            <tr><td>D</td><td>Proposed HMD + Proposed RGB (M)</td><td>3.57 &plusmn; 2.71</td><td>5.23 &plusmn; 4.86</td><td>2.55 &plusmn; 1.80</td><td>4.20 &plusmn; 3.73</td><td>8.33 &plusmn; 4.04</td><td>7.29 &plusmn; 4.28</td><td>155 &plusmn; 6</td></tr>
-            <tr class="ours"><td>E</td><td>EgoPoseVR (HMD + RGB-D (M) + KPO)</td><td>1.66 &plusmn; 1.05</td><td>4.75 &plusmn; 4.35</td><td>2.05 &plusmn; 1.53</td><td>3.63 &plusmn; 3.31</td><td>8.21 &plusmn; 3.96</td><td>6.74 &plusmn; 3.94</td><td>97 &plusmn; 6</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="fig-caption">
-        Module-level comparison with state-of-the-art methods on the synthetic dataset. Metrics are reported separately for the upper body (-U) and lower body (-L). MPJPE and PA-MPJPE are in cm, MPJRE is in degrees.
-      </p>
-      <h4 class="title is-5" style="margin-top: 2rem;">Ablation Study</h4>
-      <div class="table-container" style="margin-top: 1rem;">
-        <table class="table is-bordered is-narrow is-fullwidth results-table">
-          <thead>
-            <tr><th>Method</th><th>MPJPE &darr;</th><th>PA-MPJPE &darr;</th><th>MPJRE &darr;</th><th>FPS &uarr;</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>HMD Only</td><td>6.26 &plusmn; 4.03</td><td>4.85 &plusmn; 3.05</td><td>9.26 &plusmn; 3.85</td><td>212 &plusmn; 6</td></tr>
-            <tr><td>HMD + RGB (S)</td><td>4.42 &plusmn; 3.47</td><td>3.37 &plusmn; 2.57</td><td>8.12 &plusmn; 3.82</td><td>158 &plusmn; 8</td></tr>
-            <tr><td>HMD + RGB (M)</td><td>4.25 &plusmn; 3.28</td><td>3.22 &plusmn; 2.47</td><td>7.90 &plusmn; 3.68</td><td>155 &plusmn; 6</td></tr>
-            <tr><td>HMD + RGB-D (M)</td><td>3.95 &plusmn; 3.05</td><td>2.96 &plusmn; 2.21</td><td>7.61 &plusmn; 3.51</td><td>154 &plusmn; 7</td></tr>
-            <tr class="ours"><td>+ KPO (Full System)</td><td>2.92 &plusmn; 2.16</td><td>2.70 &plusmn; 2.17</td><td>7.61 &plusmn; 3.51</td><td>97 &plusmn; 6</td></tr>
-            <tr><td>&minus; Cross-Modal Fusion</td><td>4.08 &plusmn; 3.03</td><td>3.10 &plusmn; 2.19</td><td>7.65 &plusmn; 3.62</td><td>156 &plusmn; 5</td></tr>
-            <tr><td>&minus; Spatiotemporal Encoder</td><td>6.42 &plusmn; 4.19</td><td>5.35 &plusmn; 3.28</td><td>14.29 &plusmn; 5.07</td><td>189 &plusmn; 6</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="fig-caption">
-        Ablation study of input modalities and model components. (S): single-frame RGB input; (M): multi-frame RGB input.
-      </p>
-    </div>
-  </section>
-
   <!-- Qualitative Results Section -->
   <section class="section">
     <div class="container is-max-desktop">
@@ -506,6 +462,51 @@
           </p>
         </div>
       </div>
+    </div>
+  </section>
+
+  
+  <!-- Quantitative Results Section -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Quantitative Results</h2>
+      <div class="table-container" style="margin-top: 1rem;">
+        <table class="table is-bordered is-narrow is-fullwidth results-table">
+          <thead>
+            <tr><th></th><th>Method</th><th>MPJPE-U &darr;</th><th>MPJPE-L &darr;</th><th>PA-MPJPE-U &darr;</th><th>PA-MPJPE-L &darr;</th><th>MPJRE-U &darr;</th><th>MPJRE-L &darr;</th><th>FPS &uarr;</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>A</td><td>EgoPoser</td><td>5.61 &plusmn; 3.76</td><td>8.45 &plusmn; 5.99</td><td>4.13 &plusmn; 2.56</td><td>7.36 &plusmn; 5.08</td><td>15.48 &plusmn; 6.24</td><td>10.72 &plusmn; 4.89</td><td>216 &plusmn; 16</td></tr>
+            <tr><td>B</td><td>EgoPoser + EgoPoseFormer</td><td>4.92 &plusmn; 3.35</td><td>6.44 &plusmn; 4.92</td><td>3.66 &plusmn; 2.41</td><td>5.34 &plusmn; 3.94</td><td>15.39 &plusmn; 6.21</td><td>9.97 &plusmn; 4.63</td><td>29 &plusmn; 1</td></tr>
+            <tr><td>C</td><td>Proposed HMD + EgoPoseFormer</td><td>3.60 &plusmn; 2.80</td><td>5.82 &plusmn; 4.88</td><td>2.68 &plusmn; 1.81</td><td>4.83 &plusmn; 3.80</td><td>8.59 &plusmn; 4.06</td><td>7.73 &plusmn; 4.24</td><td>29 &plusmn; 2</td></tr>
+            <tr><td>D</td><td>Proposed HMD + Proposed RGB (M)</td><td>3.57 &plusmn; 2.71</td><td>5.23 &plusmn; 4.86</td><td>2.55 &plusmn; 1.80</td><td>4.20 &plusmn; 3.73</td><td>8.33 &plusmn; 4.04</td><td>7.29 &plusmn; 4.28</td><td>155 &plusmn; 6</td></tr>
+            <tr class="ours"><td>E</td><td>EgoPoseVR (HMD + RGB-D (M) + KPO)</td><td>1.66 &plusmn; 1.05</td><td>4.75 &plusmn; 4.35</td><td>2.05 &plusmn; 1.53</td><td>3.63 &plusmn; 3.31</td><td>8.21 &plusmn; 3.96</td><td>6.74 &plusmn; 3.94</td><td>97 &plusmn; 6</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fig-caption">
+        Module-level comparison with state-of-the-art methods on the synthetic dataset. Metrics are reported separately for the upper body (-U) and lower body (-L). MPJPE and PA-MPJPE are in cm, MPJRE is in degrees.
+      </p>
+      <h4 class="title is-5" style="margin-top: 2rem;">Ablation Study</h4>
+      <div class="table-container" style="margin-top: 1rem;">
+        <table class="table is-bordered is-narrow is-fullwidth results-table">
+          <thead>
+            <tr><th>Method</th><th>MPJPE &darr;</th><th>PA-MPJPE &darr;</th><th>MPJRE &darr;</th><th>FPS &uarr;</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>HMD Only</td><td>6.26 &plusmn; 4.03</td><td>4.85 &plusmn; 3.05</td><td>9.26 &plusmn; 3.85</td><td>212 &plusmn; 6</td></tr>
+            <tr><td>HMD + RGB (S)</td><td>4.42 &plusmn; 3.47</td><td>3.37 &plusmn; 2.57</td><td>8.12 &plusmn; 3.82</td><td>158 &plusmn; 8</td></tr>
+            <tr><td>HMD + RGB (M)</td><td>4.25 &plusmn; 3.28</td><td>3.22 &plusmn; 2.47</td><td>7.90 &plusmn; 3.68</td><td>155 &plusmn; 6</td></tr>
+            <tr><td>HMD + RGB-D (M)</td><td>3.95 &plusmn; 3.05</td><td>2.96 &plusmn; 2.21</td><td>7.61 &plusmn; 3.51</td><td>154 &plusmn; 7</td></tr>
+            <tr class="ours"><td>+ KPO (Full System)</td><td>2.92 &plusmn; 2.16</td><td>2.70 &plusmn; 2.17</td><td>7.61 &plusmn; 3.51</td><td>97 &plusmn; 6</td></tr>
+            <tr><td>&minus; Cross-Modal Fusion</td><td>4.08 &plusmn; 3.03</td><td>3.10 &plusmn; 2.19</td><td>7.65 &plusmn; 3.62</td><td>156 &plusmn; 5</td></tr>
+            <tr><td>&minus; Spatiotemporal Encoder</td><td>6.42 &plusmn; 4.19</td><td>5.35 &plusmn; 3.28</td><td>14.29 &plusmn; 5.07</td><td>189 &plusmn; 6</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fig-caption">
+        Ablation study of input modalities and model components. (S): single-frame RGB input; (M): multi-frame RGB input.
+      </p>
     </div>
   </section>
 
