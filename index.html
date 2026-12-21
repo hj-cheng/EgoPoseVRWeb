@@ -5,7 +5,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>EgoPoseVR</title>
+  <title>AIMoGen</title>
 
   <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
   <link rel="stylesheet" href="./static/css/bulma.min.css">
@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <link rel="stylesheet" href="./static/css/index.css">
-  <link rel="icon" href="./static/images/logo-small-nobg.png">
+  <link rel="icon" href="./static/images/favicon.svg">
 
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
   <script defer src="./static/js/fontawesome.all.min.js"></script>
@@ -95,6 +95,44 @@
       font-size: 0.95rem;
     }
 
+    .fig-caption {
+      margin-top: 0.75rem;
+      line-height: 1.5;
+      font-size: 0.9rem;
+      color: #7a7a7a;
+      text-align: justify;
+    }
+
+    .paper-fig {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .video-placeholder {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 10px;
+      background: #f5f5f5;
+      border: 1px dashed #b5b5b5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #7a7a7a;
+      font-size: 1.1rem;
+    }
+
+    .results-table th,
+    .results-table td {
+      text-align: center !important;
+      vertical-align: middle !important;
+    }
+
+    .results-table tr.ours td {
+      font-weight: 600;
+      background: #f3f0ff;
+    }
+
     .contribution-block {
       margin-top: 0.5rem;
       font-style: italic;
@@ -121,28 +159,28 @@
         <div class="columns is-centered">
           <div class="column has-text-centered">
             <h1 class="title is-1 publication-title">
-              EgoPoseVR: Spatiotemporal Multi-Modal Reasoning for Egocentric Full-Body Pose in Virtual Reality
+              AIMoGen: Adaptive Intent-to-Motion Generation for Embodied Avatar Interaction
             </h1>
 
-
+            <!-- TODO: confirm affiliations (all authors are currently listed under NUS). -->
             <div class="author-block-container is-size-5">
               <div class="publication-authors">
                 <span class="author-block">
-                  <a href="https://hj-cheng.github.io/">Haojie Cheng</a><sup>1</sup>,</span>
-                <span class="author-block">
-                <span class="author-block">
-                  <a href="https://hj-cheng.github.io/EgoPoseVRWeb/">Shaun Jing Heng Ong</a><sup>1</sup>
+                  <a href="https://hj-cheng.github.io/">Haojie Cheng</a><sup>1</sup>
                 </span>
                 <span class="author-block">
-                  <a href="https://shaoyuca.github.io/mypage/">Shaoyu Cai</a><sup>1</sup>
+                  Aiden Tat Yang Koh<sup>1</sup>
+                </span>
+                <span class="author-block">
+                  Matthew Kuang Liang Chan<sup>1</sup>
                 </span>
               </div>
               <div class="publication-authors">
                 <span class="author-block">
-                  <a href="https://hj-cheng.github.io/EgoPoseVRWeb/">Aiden Tat Yang Koh</a><sup>1</sup>
+                  Qixin Wang<sup>1</sup>
                 </span>
                 <span class="author-block">
-                  <a href="https://hj-cheng.github.io/EgoPoseVRWeb/">Fuxi Ouyang</a><sup>2</sup>
+                  <a href="https://shaoyuca.github.io/mypage/">Shaoyu Cai</a><sup>1</sup>
                 </span>
                 <span class="author-block">
                   <a href="https://cde.nus.edu.sg/edic/staff/khoo-eng-tat/">Eng Tat Khoo</a><sup>1</sup>
@@ -150,26 +188,24 @@
               </div>
 
               <div class="affiliation-block">
-                <span class="author-block"><sup>1</sup>National University of Singapore
-                 </span><br>
-                <span class="author-block"><sup>2</sup>Singapore University of Technology and Design</span>
+                <span class="author-block"><sup>1</sup>National University of Singapore</span>
               </div>
             </div>
-            
 
+            <!-- TODO: replace the "#" links once the paper / arXiv / code are public, and remove the "disabled" attribute + "(coming soon)". -->
             <div class="publication-links">
               <!-- Paper -->
               <span class="link-block">
-                <a href="./static/pdf/paper.pdf" class="external-link button is-normal is-rounded is-dark">
+                <a href="#" class="external-link button is-normal is-rounded is-dark" disabled>
                   <span class="icon">
                     <i class="fas fa-file-pdf"></i>
                   </span>
-                  <span>Paper</span>
+                  <span>Paper (coming soon)</span>
                 </a>
               </span>
               <!-- arXiv -->
               <span class="link-block">
-                <a href="https://www.arxiv.org/abs/2602.05590" class="external-link button is-normal is-rounded is-dark">
+                <a href="" class="external-link button is-normal is-rounded is-dark">
                   <span class="icon">
                     <i class="ai ai-arxiv"></i>
                   </span>
@@ -178,20 +214,11 @@
               </span>
               <!-- Code -->
               <span class="link-block">
-                <a href="https://github.com/hj-cheng/EgoPoseVR" class="external-link button is-normal is-rounded is-dark">
+                <a href="" class="external-link button is-normal is-rounded is-dark">
                   <span class="icon">
                     <i class="fab fa-github"></i>
                   </span>
                   <span>Code</span>
-                </a>
-              </span>
-              <!-- Dataset -->
-              <span class="link-block">
-                <a href="https://huggingface.co/datasets/AplusX/EgoPoseVR" class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon">
-                    <i class="fas fa-database"></i>
-                  </span>
-                  <span>Dataset</span>
                 </a>
               </span>
             </div>
@@ -201,7 +228,20 @@
     </div>
   </section>
 
-  <!-- Big Demo Section -->
+  <!-- Teaser -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container is-max-desktop">
+      <img src="./static/images/Teaser.png" alt="AIMoGen teaser" class="paper-fig">
+      <p class="fig-caption">
+        Free-form user commands are grounded into ordered tasks and instantiated as avatar-specific interaction
+        configurations. The third-person view (left) illustrates adaptive execution, while the top-down view (right)
+        highlights its spatial organization. Replanning from the current avatar state enables natural, human-like
+        motion that follows evolving user intent.
+      </p>
+    </div>
+  </section>
+
+  <!-- Video Section -->
   <section class="section">
     <div class="container is-max-desktop">
       <h2 class="title is-3 has-text-centered">Video</h2>
@@ -210,7 +250,7 @@
         <div class="column is-four-fifths">
           <div class="publication-video">
             <iframe
-              src="https://www.youtube.com/embed/mXbmyF7D1E0?start=18"
+              src="https://www.youtube.com/embed/pmh7gZPg6_A"
               frameborder="0"
               allow="autoplay; encrypted-media; picture-in-picture"
               allowfullscreen
@@ -222,7 +262,6 @@
     </div>
   </section>
 
-
   <!-- Abstract Section -->
   <section class="section">
     <div class="container is-max-desktop">
@@ -231,17 +270,9 @@
         <div class="column is-four-fifths">
           <div class="content has-text-justified">
             <p>
-            Immersive virtual reality (VR) applications demand accurate, temporally coherent full-body pose tracking. Recent head-mounted camera-based approaches show promise in egocentric pose estimation, but encounter challenges when applied to VR head-mounted displays (HMDs), including temporal instability, inaccurate lower-body estimation, and the lack of real-time performance. To address these limitations, we present EgoPoseVR, an end-to-end framework for accurate egocentric full-body pose estimation in VR that integrates headset motion cues with egocentric RGB-D observations through a dual-modality fusion pipeline. A spatiotemporal encoder extracts frame- and joint-level representations, which are fused via cross-attention to fully exploit complementary motion cues across modalities. A kinematic optimization module then imposes constraints from HMD signals, enhancing the accuracy and stability of pose estimation. To facilitate training and evaluation, we introduce a large-scale synthetic dataset of over 1.8 million temporally aligned HMD and RGB-D frames across diverse VR scenarios. Experimental results show that EgoPoseVR outperforms state-of-the-art egocentric pose estimation models. A user study in real-world scenes further shows that EgoPoseVR achieved significantly higher subjective ratings in accuracy, stability, embodiment, and intention for future use compared to baseline methods. These results show that EgoPoseVR enables robust full-body pose tracking, offering a practical solution for accurate VR embodiment without requiring additional body-worn sensors or room-scale tracking systems.
+            Interactive embodied agents require the ability to translate free-form user intent into continuous full-body motion across successive tasks while remaining responsive to instruction changes during execution. Although recent controllable motion models provide flexible motion priors, generalizing them to autonomous target-directed tasks with suitable interaction configurations remains challenging. We propose <em>AIMoGen</em>, an adaptive intent-to-motion generation framework that grounds user commands and decomposes compound instructions into ordered tasks. For target-directed interactions, <em>AIMoGen</em> instantiates abstract tasks as avatar-specific terminal interaction configurations by considering kinematic reachability, while coordinating visual attention with the intended interaction. A hierarchical multi-horizon controller then organizes each execution plan into task objectives, near-term motion previews, and primitive-level corrections for accurate and coherent streaming motion generation. Through closed-loop adaptation, <em>AIMoGen</em> updates ongoing execution from the avatar's current state under runtime updates, enabling coherent real-time adaptation. Experimental results across multiple datasets show that <em>AIMoGen</em> outperforms state-of-the-art controllable motion generation methods in overall performance and runtime adaptability. A user study further demonstrates significantly higher subjective ratings across all evaluation criteria. These results demonstrate the effectiveness of <em>AIMoGen</em> in enabling continuous embodied avatar interaction driven by compound user instructions while leveraging a reusable scene-agnostic motion prior.
             </p>
           </div>
-        </div>
-      </div>
-
-      <!-- Teaser Image -->
-      <div class="columns is-centered has-text-centered" style="margin-top: 2rem;">
-        <div class="column is-full-width">
-          <img src="./static/images/Teaser.png" alt="Teaser Image"
-            style="width: 100%; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
         </div>
       </div>
     </div>
@@ -253,140 +284,208 @@
       <h2 class="title is-3 has-text-centered">Method</h2>
       <div class="columns is-centered has-text-centered">
         <div class="column is-full-width">
-          <img src="./static/images/Pipeline.jpg" alt="Method Image"
-            style="width: 100%; border-radius: 10px; margin-top: 1rem; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+          <img src="./static/images/Pipeline.png" alt="AIMoGen framework overview" class="paper-fig"
+            style="margin-top: 1rem;">
+          <p class="fig-caption">
+            Workflow of the AIMoGen framework for adaptive full-body motion generation. Task Orchestration interprets
+            instructions and organizes them into a task queue, while Goal-Centric Embodied Interaction incorporates
+            avatar-specific characteristics to transform abstract tasks into concrete execution plans. Multi-Horizon
+            Motion Control executes these plans effectively while adapting to runtime updates.
+          </p>
+        </div>
+      </div>
+
+      <div class="columns is-variable is-5" style="margin-top: 1.5rem;">
+        <div class="column">
+          <h4 class="title is-5">Embodied Instruction Orchestration</h4>
+          <div class="content">
+            <p>
+              Speech or text commands, optionally combined with hand gestures, are grounded against the runtime
+              scene state to resolve ambiguous target references. Compound instructions are then decomposed into
+              motion-aligned tasks and kept in an ordered, revisable task queue.
+            </p>
+          </div>
+        </div>
+        <div class="column">
+          <h4 class="title is-5">Goal-Centric Embodied Interaction</h4>
+          <div class="content">
+            <p>
+              For target-directed tasks, avatar-specific reachability maps determine a kinematically feasible
+              stopping position, body orientation, and interaction hand. An anticipatory gaze adapter coordinates
+              visual attention with the target as the interaction approaches.
+            </p>
+          </div>
+        </div>
+        <div class="column">
+          <h4 class="title is-5">Hierarchical Multi-Horizon Control</h4>
+          <div class="content">
+            <p>
+              Each execution plan is organized into long-horizon task objectives, mid-horizon motion previews, and
+              short-horizon primitive constraints, which jointly condition a streaming motion-primitive generator.
+              When the instruction or scene changes, guidance is rebuilt from the current avatar state.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="columns is-centered has-text-centered" style="margin-top: 1.5rem;">
+        <div class="column is-full-width">
+          <img src="./static/images/Interaction.png" alt="Goal-centric embodied interaction" class="paper-fig">
+          <p class="fig-caption">
+            Goal-centric embodied interaction. Left: avatar-specific reach capability obtained from reachability
+            calibration. Middle: the execution plan automatically guides target-directed locomotion. Right:
+            gaze-coordinated interaction, with the translucent yellow avatar representing motion without gaze
+            coordination.
+          </p>
+        </div>
+      </div>
+
+      <div class="columns is-centered has-text-centered" style="margin-top: 1.5rem;">
+        <div class="column is-full-width">
+          <img src="./static/images/Controller.png" alt="Hierarchical multi-horizon motion controller"
+            class="paper-fig">
+          <p class="fig-caption">
+            Overview of the hierarchical multi-horizon motion controller. Long-, mid-, and short-horizon conditions
+            derived from the execution plan and current avatar state jointly guide streaming generation, with
+            independent token dropout promoting complementary temporal control. Gaze refinement supports
+            target-directed interactions, while the trailing frames form the next motion history and the final frame
+            updates the avatar state.
+          </p>
         </div>
       </div>
     </div>
   </section>
 
-    <section class="section">
+  <!-- Comparison Section -->
+  <section class="section">
     <div class="container is-max-desktop">
-      <h2 class="title is-3 has-text-centered">EgoPoseVR Dataset</h2>
+      <h2 class="title is-3 has-text-centered">Comparison with Controllable Motion Generators</h2>
 
-      <div class="columns is-variable is-6" style="margin-bottom: 2rem;">
-
-        <!-- LEFT COLUMN -->
-        <div class="column">
-          <h4 class="title is-5"><strong>Overview</strong></h4>
-          <div class="content">
-            <ul>
-              <li><strong>Motions:</strong> 2,350 (from AMASS)</li>
-              <li><strong>Scenes:</strong> 8 UE5 environments × 30 locations + 100 HDR images</li>
-              <li><strong>Outfits:</strong> 100 garments + 20 shoes</li>
-              <li><strong>Generated Sequences:</strong> 18,235</li>
-              <li><strong>Generated Frames:</strong> 1.8M (60 FPS)</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- RIGHT COLUMN -->
-        <div class="column">
-          <h4 class="title is-5"><strong>Annotations</strong></h4>
-          <div class="content">
-            <ul>
-              <li>Temporal RGB-D egocentric downward-facing images</li>
-              <li>3D pose of VR headset & controllers</li>
-              <li>SMPL pelvis & camera-centered joint poses (3D)</li>
-              <li>2D joint projections in RGB images</li>
-              <li>SMPL structural parameters</li>
-              <li>Camera intrinsics & head extrinsics</li>
-            </ul>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- VIDEO -->
-      <div class="columns is-centered has-text-centered">
-        <div class="column is-four-fifths">
-          <video 
-            controls 
-            preload="metadata"
-            style="width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);">
-            
-            <source src="./static/videos/Dataset.mp4" type="video/mp4">
-          </video>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-
-    <section class="section">
-    <div class="container is-max-desktop">
-      <h2 class="title is-3 has-text-centered">Qualitative Results</h2>
-
-      <!-- Table 7 (A–J) summary above the figure -->
-      <div class="box" style="margin-top: 1rem; margin-bottom: 1.25rem;">
-        <div class="columns is-variable is-6">
-          <!-- Left column: A–E (competitors + hybrids) -->
-          <div class="column">
-            <p class="is-size-6 has-text-weight-semibold" style="margin-bottom: 0.5rem;">
-              Competitor methods (A–E)
-            </p>
-            <div class="content" style="margin-top: 0;">
-              <ul style="margin-top: 0;">
-                <li><strong>A:</strong> EgoPoser</li>
-                <li><strong>B:</strong> EgoPoser + EgoPoseFormer</li>
-                <li><strong>C:</strong> Proposed HMD + EgoPoseFormer</li>
-                <li><strong>D:</strong> Proposed HMD + Proposed RGB (M)</li>
-                <li><strong>E:</strong> EgoPoseVR (HMD + RGB-D (M) + KPO)</li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- Right column: F–J (ablations) -->
-          <div class="column">
-            <p class="is-size-6 has-text-weight-semibold" style="margin-bottom: 0.5rem;">
-              Ablation settings (F–J)
-            </p>
-            <div class="content" style="margin-top: 0;">
-              <ul style="margin-top: 0;">
-                <li><strong>F:</strong> Proposed HMD Only</li>
-                <li><strong>G:</strong> Proposed HMD + Proposed RGB (S)</li>
-                <li><strong>H:</strong> Proposed HMD + Proposed RGB (M)</li>
-                <li><strong>I:</strong> Proposed HMD + Proposed RGB-D (M)</li>
-                <li><strong>J:</strong> EgoPoseVR (HMD + RGB-D (M) + KPO)</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Figure -->
       <div class="columns is-centered has-text-centered">
         <div class="column is-full-width">
-          <img src="./static/images/QualitativeResults.jpg" alt="Qualitative Results"
-            style="width: 100%; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+          <img src="./static/images/Comparison.png" alt="Qualitative comparison" class="paper-fig">
+          <p class="fig-caption">
+            Execution comparison under the same instruction and execution plan. From left to right: MaskControl,
+            MotionLab, DARTControl, and AIMoGen. The plan specifies the approach trajectory, stopping configuration,
+            and terminal touch goal. The lower-left and lower-right views show the top-down trajectory and
+            first-person contact result, respectively. Blue denotes the prescribed root path.
+          </p>
         </div>
       </div>
 
-      <!-- Caption below the figure -->
-      <p class="is-size-10 has-text-grey" style="margin-top: 0.75rem; line-height: 1.5;">
-        Qualitative results comparing competitor methods (left column, A–E)
-        with the ablation study (right column, F–J). Each row illustrates the same motion for direct comparison.
-        In each subfigure, the leftmost blue avatar denotes the ground truth, while the remaining five avatars
-        from left to right correspond to configurations A–E (for the competitor comparison) and F–J (for the ablation study).
-        Pose errors are visualized relative to the ground truth, with deeper red indicating larger deviations.
+      <div class="content" style="margin-top: 1.5rem;">
+        <ul>
+          <li><strong>Spatial control:</strong> on BABEL, AIMoGen reaches a goal position error of 1.36 cm and a
+            trajectory position error of 2.07 cm, compared with 3.23 cm and 11.49 cm for the best baseline. On
+            BONES-SEED, the errors are 1.58 cm and 2.82 cm, compared with 3.54 cm and 4.73 cm.</li>
+          <li><strong>Motion quality:</strong> AIMoGen obtains the best FID and R@3 among the compared methods on
+            both datasets while keeping diversity close to real motion.</li>
+          <li><strong>Efficiency:</strong> AIMoGen runs at about 126 FPS on a single NVIDIA L40S GPU with 30.82M
+            parameters, supporting real-time embodied interaction in immersive XR.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Adaptive Execution Section -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">Adaptive Execution in Embodied Scenarios</h2>
+
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-full-width">
+          <img src="./static/images/Adaptive.png" alt="Adaptive execution tasks" class="paper-fig">
+          <p class="fig-caption">
+            The three adaptive-execution tasks. Left: successive tasks are executed continuously without resetting
+            the motion state. Middle: the active motion is reconditioned when its instruction is revised. Right:
+            motion execution adapts to runtime changes in the scene layout.
+          </p>
+        </div>
+      </div>
+
+      <div class="table-container" style="margin-top: 1.5rem;">
+        <table class="table is-bordered is-narrow is-fullwidth results-table">
+          <thead>
+            <tr>
+              <th>Method</th>
+              <th>Task</th>
+              <th>Success Rate &uarr;</th>
+              <th>Transition Jerk &darr;</th>
+              <th>Skate Ratio &darr;</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td rowspan="3">MaskControl</td><td>T1</td><td>71.7</td><td>11.81</td><td>11.78</td></tr>
+            <tr><td>T2</td><td>74.7</td><td>6.28</td><td>4.57</td></tr>
+            <tr><td>T3</td><td>53.6</td><td>21.41</td><td>5.05</td></tr>
+            <tr><td rowspan="3">MotionLab</td><td>T1</td><td>56.7</td><td>5.81</td><td>4.46</td></tr>
+            <tr><td>T2</td><td>64.0</td><td>6.63</td><td>1.98</td></tr>
+            <tr><td>T3</td><td>55.2</td><td>13.65</td><td>3.86</td></tr>
+            <tr><td rowspan="3">DARTControl</td><td>T1</td><td>65.0</td><td>16.71</td><td>4.38</td></tr>
+            <tr><td>T2</td><td>58.3</td><td>6.60</td><td>2.38</td></tr>
+            <tr><td>T3</td><td>49.6</td><td>3.41</td><td>3.37</td></tr>
+            <tr class="ours"><td rowspan="3">AIMoGen (Ours)</td><td>T1</td><td>91.7</td><td>1.35</td><td>2.14</td></tr>
+            <tr class="ours"><td>T2</td><td>98.3</td><td>1.25</td><td>1.16</td></tr>
+            <tr class="ours"><td>T3</td><td>99.2</td><td>1.93</td><td>2.21</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fig-caption">
+        Adaptive execution results on LINGO. T1&ndash;T3 denote continuous multi-task execution, active-task
+        reconditioning, and layout-induced path reconditioning, respectively. AIMoGen achieves the best scores
+        across all task&ndash;metric combinations.
       </p>
     </div>
   </section>
 
+  <!-- User Study Section -->
+  <section class="section">
+    <div class="container is-max-desktop">
+      <h2 class="title is-3 has-text-centered">User Study</h2>
+
+      <div class="columns is-vcentered is-variable is-6">
+        <div class="column is-half">
+          <img src="./static/images/UserStudy.png" alt="User study results" style="width: 100%;">
+        </div>
+        <div class="column is-half">
+          <div class="content">
+            <p>
+              In a within-subject study with 30 participants, AIMoGen received the highest mean rating on every
+              questionnaire item and significantly outperformed all three baselines (<em>p</em> &lt; 0.001).
+            </p>
+            <ul>
+              <li><strong>Q1:</strong> The avatar's movements looked natural and humanlike.</li>
+              <li><strong>Q2:</strong> The avatar smoothly executed the instructed multi-step action sequence.</li>
+              <li><strong>Q3:</strong> The avatar's motion appeared physically stable, without noticeable jitter or
+                drifting.</li>
+              <li><strong>Q4:</strong> The avatar appropriately adapted its motion when my instructions changed.</li>
+              <li><strong>Q5:</strong> The avatar successfully replanned its motion when the environment changed.</li>
+              <li><strong>Q6:</strong> Overall, I am satisfied with the avatar's performance.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <p class="fig-caption">
+        Ratings on a 5-point Likert scale. (n.s.): no statistical significance, (*): p &le; 0.05, (**): p &le; 0.01,
+        (***): p &le; 0.001.
+      </p>
+    </div>
+  </section>
 
   <!-- Citation Section -->
+  <!-- TODO: uncomment and fill in the venue once it is final.
   <section class="section" id="BibTeX">
     <div class="container is-max-desktop content">
       <h2 class="title">Citation</h2>
-      <pre><code>@article{cheng2026egoposevr,
-  title={EgoPoseVR: Spatiotemporal Multi-Modal Reasoning for Egocentric Full-Body Pose in Virtual Reality},
-  author={Cheng, Haojie and Ong, Shaun Jing Heng and Cai, Shaoyu and Koh, Aiden Tat Yang and Ouyang, Fuxi and Khoo, Eng Tat},
-  journal={arXiv preprint arXiv:2602.05590},
+      <pre><code>@article{cheng2026aimogen,
+  title={AIMoGen: Adaptive Intent-to-Motion Generation for Embodied Avatar Interaction},
+  author={Cheng, Haojie and Koh, Aiden Tat Yang and Chan, Matthew Kuang Liang and Wang, Qixin and Cai, Shaoyu and Khoo, Eng Tat},
+  journal={...},
   year={2026}}
 </code></pre>
     </div>
   </section>
+  -->
 
   <footer class="footer">
     <div class="container">
